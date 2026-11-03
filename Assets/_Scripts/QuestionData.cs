@@ -1,10 +1,12 @@
 using UnityEngine;
+using System.Collections.Generic;
 
 [CreateAssetMenu(fileName = "newQuestionData", menuName = "ScriptableObject/QuestionData")]
 public class QuestionData : ScriptableObject
 {
     #region Variables
     [SerializeField] private string question;
+    [SerializeField] private List<string> answers = new List<string>();
     [SerializeField] private string answer1;
     [SerializeField] private string answer2;
     [SerializeField] private string answer3;
