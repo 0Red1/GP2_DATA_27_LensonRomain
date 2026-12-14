@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: Q4
   m_EditorClassIdentifier: Assembly-CSharp::QuestionData
   question: "En quelle ann\xE9e est sortie le 1er comics Spider-Man ?"
-  answer1: jsp
-  answer2: jsp
-  answer3: jsp le bon
-  answer4: "La r\xE9ponse D"
+  answers:
+  - //
+  - //
+  - //
+  - //
   goodAnswer: 2

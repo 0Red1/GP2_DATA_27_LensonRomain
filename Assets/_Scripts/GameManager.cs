@@ -1,18 +1,17 @@
-using System.Collections;
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
 public class GameManager : MonoBehaviour
 {
     #region Variables
+    public event Action OnPlayerAnswer;
 
     [SerializeField] private List<QuestionData> questionDatas = new List<QuestionData>();
-
     [SerializeField] private int _currentQuestion = 0;
     public bool isReplied = false;
 
     private static GameManager _instance;
-
     #endregion
 
     public static GameManager Instance => _instance;
@@ -55,14 +54,7 @@ public class GameManager : MonoBehaviour
 
     void GameLoop()
     {
-        UIManager.Instance.AddUi(questionDatas[0].Question);
-        UIManager.Instance.AddBtn1Logic(0, questionDatas[_currentQuestion].GoodAnswer,
-            questionDatas[_currentQuestion].Answer1);
-        UIManager.Instance.AddBtn2Logic(1, questionDatas[_currentQuestion].GoodAnswer,
-            questionDatas[_currentQuestion].Answer2);
-        UIManager.Instance.AddBtn3Logic(2, questionDatas[_currentQuestion].GoodAnswer,
-            questionDatas[_currentQuestion].Answer3);
-        UIManager.Instance.AddBtn4Logic(3, questionDatas[_currentQuestion].GoodAnswer,
-            questionDatas[_currentQuestion].Answer4);
+        UIManager.Instance.AddUi(questionDatas[_currentQuestion].question);
+        UIManager.Instance.AddBtnLogic(questionDatas[_currentQuestion]);
     }
 }

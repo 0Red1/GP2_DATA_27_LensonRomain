@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: Q1
   m_EditorClassIdentifier: Assembly-CSharp::QuestionData
   question: De quelle couleur est le costume de base de Spider-Man ?
-  answer1: Rouge et Bleu
-  answer2: Noir et Blanc
-  answer3: Violet et Vert
-  answer4: Orange et Jaune
+  answers:
+  - Rouge et Bleu
+  - Noir et Blanc
+  - Violet et Vert
+  - Orange et Jaune
   goodAnswer: 0

@@ -132,7 +132,7 @@ GameObject:
   - component: {fileID: 66878099}
   - component: {fileID: 66878098}
   m_Layer: 5
-  m_Name: Button
+  m_Name: Button A
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1166,7 +1166,7 @@ GameObject:
   - component: {fileID: 1064733887}
   - component: {fileID: 1064733886}
   m_Layer: 5
-  m_Name: Button (2)
+  m_Name: Button C
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1663,7 +1663,7 @@ GameObject:
   - component: {fileID: 1225067301}
   - component: {fileID: 1225067300}
   m_Layer: 5
-  m_Name: Button (1)
+  m_Name: Button B
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2266,7 +2266,7 @@ GameObject:
   - component: {fileID: 1962574692}
   - component: {fileID: 1962574691}
   m_Layer: 5
-  m_Name: Button (3)
+  m_Name: Button D
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2480,10 +2480,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIManager
   questionTxt: {fileID: 1725084595}
-  btn1: {fileID: 66878098}
-  btn2: {fileID: 1225067300}
-  btn3: {fileID: 1064733886}
-  btn4: {fileID: 1962574691}
+  buttons:
+  - {fileID: 66878098}
+  - {fileID: 1225067300}
+  - {fileID: 1064733886}
+  - {fileID: 1962574691}
 --- !u!4 &2103037092
 Transform:
   m_ObjectHideFlags: 0
